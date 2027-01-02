@@ -77,10 +77,10 @@ export const GROOMING_MODES: GroomingMode[] = [
     badge: "45 Min",
     image: "/images/barber-cut.jpg",
     imageAlt: "Potongan rambut pria presisi di kursi barbershop modern D'Pax",
-    heroEyebrow: "01 — PRECISION HAIRCUT & STYLING",
+    heroEyebrow: "01 · PRECISION HAIRCUT & STYLING",
     heroHeadline: "Potongan tajam. Rapi sepanjang minggu.",
     heroLead:
-      "Konsultasi bentuk kepala dan arah tumbuh rambut sebelum eksekusi fade, taper, atau classic cut — lengkap dengan keramas hangat, pijat ringan, dan styling pomade.",
+      "Konsultasi bentuk kepala dan arah tumbuh rambut sebelum eksekusi fade, taper, atau classic cut, lengkap dengan keramas hangat, pijat ringan, dan styling pomade.",
     chapter2Title: "SPESIFIKASI CUT",
     specsLeft: [
       { label: "TEKNIK", value: "SCISSOR + FADE", sub: "Gradasi halus & garis tengkuk rapi" },
@@ -90,12 +90,12 @@ export const GROOMING_MODES: GroomingMode[] = [
       { label: "DURASI", value: "40–45 MNT", sub: "Tanpa terburu-buru, hasil konsisten" },
       { label: "STYLING", value: "MATTE / SHINE", sub: "Clay, pomade, atau powder pilihan" },
     ],
-    chapter3Eyebrow: "03 — CLEAN DETAILING & FINISH",
-    chapter3Headline: "Bukan sekadar pendek — tapi pas dengan karakter wajah.",
+    chapter3Eyebrow: "03 · CLEAN DETAILING & FINISH",
+    chapter3Headline: "Bukan sekadar pendek, tapi pas dengan karakter wajah.",
     chapter3Body:
       "Kapster kami menyesuaikan tinggi taper, ketebalan bagian atas, dan tekstur ujung rambut agar tetap mudah diatur sendiri di rumah maupun saat berangkat kerja.",
     chapter3Pills: ["Konsultasi Bentuk Wajah", "Skin / Mid / Low Fade", "Hot Towel Finish", "Hair Tonic & Styling"],
-    chapter4Eyebrow: "04 — DETAIL PRESISI POTONGAN",
+    chapter4Eyebrow: "04 · DETAIL PRESISI POTONGAN",
     chapter4Headline: "Rapi di setiap sudut, dari pelipis hingga tengkuk.",
     chapter4Sub: "Klik titik detail untuk melihat standar potongan di D'Pax Barbershop.",
     hotspots: [
@@ -143,7 +143,7 @@ export const GROOMING_MODES: GroomingMode[] = [
     badge: "Hot Towel",
     image: "/images/barber-shave.jpg",
     imageAlt: "Perawatan cukur jenggot klasik dengan handuk hangat di barbershop",
-    heroEyebrow: "02 — TRADITIONAL HOT TOWEL RITUAL",
+    heroEyebrow: "02 · TRADITIONAL HOT TOWEL RITUAL",
     heroHeadline: "Cukur bersih. Kulit tenang tanpa iritasi.",
     heroLead:
       "Ritual handuk hangat untuk membuka pori-pori dan melunakkan rambut wajah, diikuti busa cukur lembut, sculpting garis rahang, dan aftershave balm yang menenangkan.",
@@ -156,12 +156,12 @@ export const GROOMING_MODES: GroomingMode[] = [
       { label: "DURASI", value: "25–35 MNT", sub: "Bisa digabung dengan haircut" },
       { label: "PROTEKSI", value: "COLD TOWEL", sub: "Menutup pori + soothing balm" },
     ],
-    chapter3Eyebrow: "03 — BARBER SHOP RITUAL",
+    chapter3Eyebrow: "03 · BARBER SHOP RITUAL",
     chapter3Headline: "Momen rehat sejenak di tengah padatnya jadwal Cikarang.",
     chapter3Body:
       "Menggunakan pisau baru sekali pakai untuk setiap pelanggan dengan standar kebersihan ketat, menghasilkan garis jenggot tajam atau cukur licin yang nyaman.",
     chapter3Pills: ["Fresh Blade Setiap Klien", "Hot & Cold Towel", "Beard Line-Up", "Soothing Aftershave"],
-    chapter4Eyebrow: "04 — ZONA GROOMING WAJAH",
+    chapter4Eyebrow: "04 · ZONA GROOMING WAJAH",
     chapter4Headline: "Detail presisi di pipi, kumis, dan garis leher.",
     chapter4Sub: "Pilih titik zona untuk melihat proses perawatan jenggot dan cukur.",
     hotspots: [
@@ -209,7 +209,7 @@ export const GROOMING_MODES: GroomingMode[] = [
     badge: "Modern Style",
     image: "/images/barber-perm.jpg",
     imageAlt: "Styling modern Korean down perm dan pewarnaan rambut pria",
-    heroEyebrow: "03 — TEXTURE & COLOR UPGRADE",
+    heroEyebrow: "03 · TEXTURE & COLOR UPGRADE",
     heroHeadline: "Rambut samping rapi. Volume natural.",
     heroLead:
       "Solusi praktis bagi rambut pria yang sering mengembang di samping (Down Perm) atau ingin tekstur gelombang natural ala Korea serta pewarnaan rambut yang halus.",
@@ -222,12 +222,12 @@ export const GROOMING_MODES: GroomingMode[] = [
       { label: "DURASI", value: "60–90 MNT", sub: "Termasuk potong & styling akhir" },
       { label: "KETAHANAN", value: "4–8 MINGGU", sub: "Tergantung laju tumbuh rambut" },
     ],
-    chapter3Eyebrow: "03 — EFFORTLESS DAILY LOOK",
+    chapter3Eyebrow: "03 · EFFORTLESS DAILY LOOK",
     chapter3Headline: "Bangun tidur langsung rapi tanpa styling lama.",
     chapter3Body:
       "Formula lembut khusus rambut pria yang menjaga kelembapan helai rambut, sehingga hasil down perm atau texture perm tetap terasa empuk dan natural.",
     chapter3Pills: ["Side Down Perm", "Korean Texture Perm", "Natural Black Cover", "Fashion Ash & Brown"],
-    chapter4Eyebrow: "04 — FOKUS PERM & WARNA",
+    chapter4Eyebrow: "04 · FOKUS PERM & WARNA",
     chapter4Headline: "Transformasi rapi yang tetap terlihat profesional.",
     chapter4Sub: "Klik titik detail untuk melihat area fokus layanan Perm & Color.",
     hotspots: [
@@ -275,10 +275,10 @@ export const GROOMING_MODES: GroomingMode[] = [
     badge: "Relaxation",
     image: "/images/barber-spa.jpg",
     imageAlt: "Perawatan scalp detox, creambath dan relaksasi kepala pria",
-    heroEyebrow: "04 — SCALP CARE & RELAXATION",
+    heroEyebrow: "04 · SCALP CARE & RELAXATION",
     heroHeadline: "Kulit kepala segar. Bebas penat kerja.",
     heroLead:
-      "Perawatan kulit kepala mendalam untuk mengangkat sisa pomade, minyak berlebih, dan ketombe ringan — dipadukan pijat kepala, leher, dan bahu yang merilekskan.",
+      "Perawatan kulit kepala mendalam untuk mengangkat sisa pomade, minyak berlebih, dan ketombe ringan, dipadukan pijat kepala, leher, dan bahu yang merilekskan.",
     chapter2Title: "SPESIFIKASI SPA",
     specsLeft: [
       { label: "FOKUS", value: "SCALP DETOX", sub: "Angkat residu wax & minyak" },
@@ -288,12 +288,12 @@ export const GROOMING_MODES: GroomingMode[] = [
       { label: "DURASI", value: "35–45 MNT", sub: "Nyaman sepulang kerja di Cikarang" },
       { label: "SENSASI", value: "COOL MINT", sub: "Segar & ringan sepanjang hari" },
     ],
-    chapter3Eyebrow: "03 — AFTER-WORK RECOVERY",
+    chapter3Eyebrow: "03 · AFTER-WORK RECOVERY",
     chapter3Headline: "Reset fokus setelah seharian di kawasan industri.",
     chapter3Body:
       "Lokasi strategis di Citywalk Lippo Cikarang memudahkan Anda mampir sepulang kerja atau saat akhir pekan untuk perawatan kepala yang menyegarkan.",
     chapter3Pills: ["Deep Cleansing", "Anti-Dandruff Care", "Shoulder Massage", "Cooling Hair Tonic"],
-    chapter4Eyebrow: "04 — TAHAP HAIR SPA",
+    chapter4Eyebrow: "04 · TAHAP HAIR SPA",
     chapter4Headline: "Perawatan kulit kepala sekaligus relaksasi otot.",
     chapter4Sub: "Klik titik perawatan untuk melihat manfaat Hair Spa.",
     hotspots: [
@@ -391,7 +391,7 @@ export const DPAX_STEPS = [
   {
     num: "01",
     title: "Konsultasi Gaya & Bentuk Wajah",
-    desc: "Diskusikan referensi potongan atau kebutuhan harian Anda — kapster membantu menyesuaikan panjang dan tinggi fade.",
+    desc: "Diskusikan referensi potongan atau kebutuhan harian Anda, kapster membantu menyesuaikan panjang dan tinggi fade.",
   },
   {
     num: "02",

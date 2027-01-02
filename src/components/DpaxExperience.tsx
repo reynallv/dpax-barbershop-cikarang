@@ -168,7 +168,7 @@ export function DpaxExperience() {
   };
 
   const waUrl = useMemo(() => {
-    const text = `Halo D'Pax Barbershop Citywalk Lippo Cikarang, saya ingin tanya slot untuk ${mode.name} — ${mode.variants[selectedVariant]?.label} (Preferensi gaya: ${selectedStyleObj.label}).`;
+    const text = `Halo D'Pax Barbershop Citywalk Lippo Cikarang, saya ingin tanya slot untuk ${mode.name}, ${mode.variants[selectedVariant]?.label} (Preferensi gaya: ${selectedStyleObj.label}).`;
     return `${DPAX_BUSINESS.whatsappHref}?text=${encodeURIComponent(text)}`;
   }, [mode, selectedVariant, selectedStyleObj]);
 
@@ -291,7 +291,7 @@ export function DpaxExperience() {
           {/* CHAPTER 2: SPECS */}
           <div ref={ch2Ref} className="absolute inset-0 z-20 mx-auto flex max-w-[1440px] flex-col justify-between px-5 pt-24 pb-8 sm:px-10 lg:grid lg:grid-cols-12 lg:items-center lg:pt-16 lg:pb-0">
             <div className="text-center lg:hidden">
-              <p className="dp-eyebrow">02 — {mode.chapter2Title}</p>
+              <p className="dp-eyebrow">02 · {mode.chapter2Title}</p>
             </div>
             <div className="grid grid-cols-2 gap-3 rounded-2xl border border-current/10 bg-parchment/95 p-4 backdrop-blur-md lg:hidden">
               {[...mode.specsLeft, ...mode.specsRight].map((sp) => (
@@ -304,7 +304,7 @@ export function DpaxExperience() {
             </div>
 
             <div className="hidden space-y-10 lg:col-span-4 lg:block lg:pr-6">
-              <p className="dp-eyebrow">02 — {mode.chapter2Title}</p>
+              <p className="dp-eyebrow">02 · {mode.chapter2Title}</p>
               {mode.specsLeft.map((sp) => (
                 <div key={sp.label} className="border-t border-current/10 pt-5">
                   <div className="dp-spec-dt">{sp.label}</div>
@@ -388,7 +388,7 @@ export function DpaxExperience() {
           {/* CHAPTER 5: HAIR STYLE SELECTOR & WHATSAPP BOOKING */}
           <div ref={ch5Ref} className="absolute inset-0 z-20 mx-auto flex max-w-[1440px] items-end justify-center px-5 pb-6 sm:px-10 lg:items-center lg:justify-end lg:pt-16 lg:pb-0">
             <div className="w-full max-w-lg rounded-3xl border border-current/15 bg-parchment/95 p-5 shadow-xl backdrop-blur-md sm:p-8">
-              <p className="dp-eyebrow mb-1.5">05 — {lang === "id" ? "RESERVASI KURSI" : "BOOK YOUR CHAIR"}</p>
+              <p className="dp-eyebrow mb-1.5">05 · {lang === "id" ? "RESERVASI KURSI" : "BOOK YOUR CHAIR"}</p>
               <h2 className="text-xl font-extrabold tracking-[-0.03em] sm:text-3xl">{mode.bookingTitle}</h2>
               <p className="mt-1.5 text-xs leading-relaxed text-umber sm:text-sm">{mode.bookingNote}</p>
 
@@ -635,7 +635,7 @@ export function DpaxExperience() {
             if (q.includes("fade") || q.includes("gaya") || q.includes("perm") || q.includes("style")) {
               return currentLang === "id"
                 ? "Untuk rambut samping yang mudah mengembang, kombinasi Low/Mid Fade atau Korean Side Down Perm paling favorit karena rapi hingga 3–4 minggu."
-                : "For thick side hair, a Low/Mid Fade or Korean Side Down Perm is our top pick — stays crisp for 3–4 weeks.";
+                : "For thick side hair, a Low/Mid Fade or Korean Side Down Perm is our top pick, stays crisp for 3–4 weeks.";
             }
             if (q.includes("book") || q.includes("antre") || q.includes("harga") || q.includes("queue")) {
               return currentLang === "id"
