@@ -71,6 +71,7 @@ export function DpaxExperience() {
 
   const handleSelectMode = (nextId: GroomingModeId) => {
     setActiveId(nextId);
+    window.dispatchEvent(new CustomEvent("lenis-scroll-to", { detail: 0 }));
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
